@@ -1,5 +1,0 @@
-![Screenshot 2023-10-20 145513](https://github.com/R-Division-2023-24-Odd/Repo-09/assets/146737445/9a304a76-c711-4501-b60e-26c4f3f90156)
-![Screenshot 2023-10-20 145735](https://github.com/R-Division-2023-24-Odd/Repo-09/assets/146737445/bc96400e-2cb3-4d29-a9bf-e1f71b7a79be)
-![Screenshot 2023-10-20 145348](https://github.com/R-Division-2023-24-Odd/Repo-09/assets/146737445/65cfc468-0ba3-4194-883a-018a2d15dced)
-![Screenshot 2023-10-20 145611](https://github.com/R-Division-2023-24-Odd/Repo-09/assets/146737445/c32679c4-38a7-43d2-ae57-51ba09d11234)
-![Screenshot 2023-10-20 145310](https://github.com/R-Division-2023-24-Odd/Repo-09/assets/146737445/23044372-b16d-403f-ac79-9a549a142a49)
