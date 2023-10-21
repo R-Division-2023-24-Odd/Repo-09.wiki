@@ -1,5 +1,5 @@
 ## Team No-09
-## 2.1Qestion and Answer
+## 2.1 Question and Answer
 
 sl no. | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
@@ -23,7 +23,7 @@ sl no. | Questions | Answers | Objective | Function | Constraint
   |   |   |   |   |  
   |   |   |   |   |
 
-## 2.2Basic Survey and Requirments
+## 2.2 Basic Survey and Requirements
 
 S. No | Observation From Surveys | Requirements
 -- | -- | --
@@ -33,7 +33,7 @@ S. No | Observation From Surveys | Requirements
 4 | Product quality | Machine must be light in weight but strong
 5 | Working | Semi-Automatic
 
-## 2.3Identifying the Clint's Objectives
+## 2.3 Identifying the Client's Objectives
 
 No. | Objectives
 -- | --
@@ -44,13 +44,13 @@ No. | Objectives
 5 | Red , sky blue , yellow colours of thread
 6 | Portable
 7 | Cylindrical shape of reel
-## Problem Definition version 1.1
 
+## Problem Definition version 1.1
 Design a semi automatic winding machine which looks aesthetically good and
 braids three different colours of threads of red, blue,yellow.The machine is port
 -able and reel on which the thread wounds is cylindrical in shape.
 
-## 2.4Constients
+## 2.4 Identify constraints
 
 1 | Dimension of the machine should be within 2 cubic feet
 -- | --
@@ -58,16 +58,16 @@ braids three different colours of threads of red, blue,yellow.The machine is por
 3 | Weight of the machine should be within the 500g
 4 | Time needed to hand over the machine is within the 3 months
 5 | The budget of the machine would be under 5000/-
-## Problem definition vresion 1.2
 
+## Problem definition version 1.2
 Design a semi automatic winding machine which looks aesthetically good and
 braids three different colours of threads of red, blue,yellow.The machine is portable
 and reel on which the thread wounds is cylindrical in shape.The dimension of the
 machine should be within the 2 cubic feet and should weigh 500g.The length of the
 thread for one complete reel is 5m.The time needed to hand over the machine is
-within the 3 months.The budget of the machine would be under 5000/-.
+within the 3 months .The budget of the machine would be under 5000/-.
 
-## 2.5Establish function
+## 2.5 Establish functions
 
   | The machine -
 -- | --
@@ -78,7 +78,6 @@ within the 3 months.The budget of the machine would be under 5000/-.
 5 | - Has on-off mechanism
 
 ## Problem definition version 1.3
-
 Design a semi automatic winding machine which looks aesthetically good and
 braids three different colours of threads of red, blue,yellow.The machine is portable
 and reel on which the thread wounds is cylindrical in shape.The dimension of the
