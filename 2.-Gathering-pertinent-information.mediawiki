@@ -1,6 +1,6 @@
 ## <div align="center">Introduction</div>
 
- Our challenge here is to achieve a machine that can braid 3 different colors of thread in a beautiful manner & later the braided thread wounds over the reel . In this project we aspire to learn about concepts of basic mechanics , electronics and a bit software which will enable us to become better engineers . We hope to make a machine to bread the thread and also unravel the delicate relationship between science and art.
+Our challenge here is to achieve a machine that can braid 3 different colors of thread in a beautiful manner & later the braided thread wounds over the reel . In this project we aspire to learn about concepts of basic mechanics , electronics and a bit software which will enable us to become better engineers . We hope to make a machine to bread the thread and also unravel the delicate relationship between science and art.
 
 ## <div align="center">Components list</div>
 ### <div align="center">Expected list of various components and their quantities :</div>
