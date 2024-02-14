@@ -1,10 +1,10 @@
-## <div align="center">Introduction</div>
+## Introduction
 
 Our challenge here is to achieve a machine that can braid 3 different colors of thread in a beautiful manner & later the braided thread wounds over the reel . In this project we aspire to learn about concepts of basic mechanics , electronics and a bit software which will enable us to become better engineers . We hope to make a machine to bread the thread and also unravel the delicate relationship between science and art.
 
-##<div align="center">Components list</div>
+## Components list
 
-###<div align="center">Expected list of various components and their quantities :</div>
+### Expected list of various components and their quantities :
 <table align="center">
  <tr>
     <th>Sl no.</th>
@@ -65,10 +65,10 @@ Our challenge here is to achieve a machine that can braid 3 different colors of 
 
 
 
-## <div align="center">Reference model</div>
+## Reference model
 <p align="center"><img src="https://github.com/R-Division-2023-24-Odd/Repo-09/assets/146355687/32e50d59-47d0-4c3b-ab7d-79a311e05985"></p>
 
-## <div align="center">Reference links</div>
+## Reference links
 <table align="center">
  <tr>
     <th>Sl no.</th>
